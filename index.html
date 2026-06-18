@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Internet fibra óptica para tu hogar. Velocidades desde 550 Mbps hasta 1 GB. Desde $20.70/mes con IVA incluido. Amazon Prime, telefonía fija e instalación gratis hoy.">
+<meta property="og:title" content="Internet Fibra Óptica – Desde $20.70/mes con IVA incluido">
+<meta property="og:description" content="Fibra óptica real desde $20.70/mes. Amazon Prime, gigas para celular y telefonía fija ilimitada incluidos. Instalación gratis hoy.">
+<meta property="og:type" content="website">
+<title>Internet Fibra Óptica – Oferta Especial Hoy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--red:#DA0021;--red-dark:#B0001A;--red-light:#FFF0F2;--red-mid:#FF1A38;--gold:#F59E0B;--gold-light:#FFFBEB;--white:#FFFFFF;--off:#F7F7F7;--gray:#6B6B6B;--dark:#111111;--border:#E5E5E5;--font:'Inter',system-ui,sans-serif;--r:12px}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--white);color:var(--dark);line-height:1.6;overflow-x:hidden}
+.topbar{background:#111;color:#fff;text-align:center;padding:.6rem 1rem;font-size:.82rem;font-weight:600;display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap}
+.topbar-msg{color:rgba(255,255,255,.8)}
+.countdown{display:inline-flex;align-items:center;gap:.3rem;background:var(--red);padding:.2rem .65rem;border-radius:4px;font-size:.8rem;font-weight:800;color:#fff}
+.countdown-num{font-variant-numeric:tabular-nums;min-width:1.4ch;display:inline-block;text-align:center}
+.logobar{background:#fff;padding:.85rem 1.5rem;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50;box-shadow:0 1px 12px rgba(0,0,0,.06)}
+.logo{display:flex;align-items:center;gap:.55rem}
+.logo-mark{background:var(--red);color:#fff;font-size:1rem;font-weight:900;padding:.32rem .75rem;border-radius:6px;letter-spacing:-.02em}
+.logo-name{font-weight:800;font-size:1rem;color:var(--dark)}
+.logobar-right{display:flex;align-items:center;gap:.75rem}
+.logobar-phones{font-size:.78rem;color:var(--gray);font-weight:600;display:flex;align-items:center;gap:.3rem}
+.logobar-cta{background:var(--red);color:#fff;padding:.55rem 1.15rem;border-radius:100px;font-size:.82rem;font-weight:700;text-decoration:none;transition:background .2s;white-space:nowrap}
+.logobar-cta:hover{background:var(--red-dark)}
+@media(max-width:500px){.logobar-phones{display:none}}
+.hero{background:linear-gradient(150deg,#0d0002 0%,#2d0006 45%,#0d0002 100%);color:#fff;padding:5rem 1.5rem 4.5rem;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 90% 70% at 50% 0%,rgba(218,0,33,.3),transparent);pointer-events:none}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:120px;background:linear-gradient(to bottom,transparent,rgba(13,0,2,.6));pointer-events:none}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:rgba(245,158,11,.15);border:1px solid rgba(245,158,11,.4);color:#fcd34d;padding:.35rem 1rem;border-radius:100px;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.09em;margin-bottom:1.5rem}
+.eyebrow-pulse{width:7px;height:7px;background:#fcd34d;border-radius:50%;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.5)}}
+.hero h1{font-size:clamp(2.1rem,5.8vw,4rem);font-weight:900;line-height:1.05;letter-spacing:-.04em;margin-bottom:1.1rem;max-width:760px;margin-left:auto;margin-right:auto}
+.hero h1 em{font-style:normal;color:#ff4d63}
+.hero h1 .hi{color:#fff}
+.hero-sub{font-size:clamp(.95rem,2vw,1.15rem);color:rgba(255,255,255,.65);margin-bottom:.75rem;max-width:530px;margin-left:auto;margin-right:auto}
+.hero-offer-pill{display:inline-flex;align-items:center;gap:.5rem;background:rgba(245,158,11,.2);border:1px solid rgba(245,158,11,.35);color:#fde68a;padding:.4rem 1.1rem;border-radius:100px;font-size:.82rem;font-weight:700;margin-bottom:2rem}
+.hero-ctas{display:flex;gap:.85rem;justify-content:center;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-primary{background:var(--red);color:#fff;padding:1rem 2.1rem;border-radius:100px;font-size:1rem;font-weight:800;text-decoration:none;transition:all .2s;border:none;cursor:pointer;font-family:var(--font);display:inline-flex;align-items:center;gap:.5rem;line-height:1}
+.btn-primary:hover{background:var(--red-mid);transform:translateY(-2px);box-shadow:0 8px 32px rgba(218,0,33,.55)}
+.btn-secondary{background:rgba(255,255,255,.08);color:#fff;padding:1rem 2.1rem;border-radius:100px;font-size:1rem;font-weight:700;text-decoration:none;border:1.5px solid rgba(255,255,255,.25);transition:all .2s;display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;font-family:var(--font)}
+.btn-secondary:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.12)}
+.hero-trust{display:flex;gap:1.75rem;justify-content:center;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:rgba(255,255,255,.55);font-weight:500}
+.scarcity{background:var(--red);padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap;text-align:center}
+.scarcity-text{color:#fff;font-size:.88rem;font-weight:700}
+.scarcity-slots{background:rgba(0,0,0,.25);color:#fff;font-size:.78rem;font-weight:800;padding:.25rem .75rem;border-radius:4px;animation:shake 4s ease-in-out infinite}
+@keyframes shake{0%,90%,100%{transform:none}92%{transform:translateX(-3px)}94%{transform:translateX(3px)}96%{transform:translateX(-2px)}98%{transform:translateX(2px)}}
+.proof-strip{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.1rem 1.5rem}
+.proof-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-around;gap:1rem;flex-wrap:wrap}
+.proof-item{text-align:center}
+.proof-num{font-size:1.5rem;font-weight:900;color:var(--red);display:block}
+.proof-label{font-size:.75rem;color:var(--gray);font-weight:600}
+.section{padding:4.5rem 1.5rem}
+.container{max-width:1080px;margin:0 auto}
+.section-tag{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:.5rem}
+.section-title{font-size:clamp(1.55rem,3.5vw,2.35rem);font-weight:900;letter-spacing:-.028em;line-height:1.1;color:var(--dark)}
+.section-sub{font-size:.97rem;color:var(--gray);margin-top:.55rem;max-width:480px;line-height:1.65}
+.centered{text-align:center}.centered .section-sub{margin-left:auto;margin-right:auto}
+.plans-section{background:var(--off)}
+.plans-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.25rem;margin-top:2.5rem}
+.plan{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:1.75rem 1.5rem;display:flex;flex-direction:column;position:relative;transition:transform .22s,box-shadow .22s}
+.plan:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,0,0,.1)}
+.plan.featured{border:2.5px solid var(--red);box-shadow:0 8px 32px rgba(218,0,33,.12)}
+.plan-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;font-size:.7rem;font-weight:800;padding:.28rem .9rem;border-radius:100px;white-space:nowrap;letter-spacing:.05em}
+.plan-name{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--gray);margin-bottom:.35rem}
+.plan-speed{font-size:2.8rem;font-weight:900;letter-spacing:-.05em;color:var(--dark);line-height:1}
+.plan-speed span{font-size:.95rem;font-weight:600;color:var(--gray)}
+.plan-divider{border:none;border-top:1px solid var(--border);margin:1rem 0}
+.plan-price-block{margin-bottom:.6rem}
+.plan-was{font-size:.78rem;color:var(--gray);margin-bottom:.1rem}
+.plan-price{font-size:2.1rem;font-weight:900;color:var(--dark);letter-spacing:-.03em;line-height:1}
+.plan-price sup{font-size:.95rem;vertical-align:super;font-weight:700}
+.plan-price sub{font-size:.78rem;font-weight:500;color:var(--gray)}
+.plan-saving{display:inline-block;background:var(--gold-light);color:#92400E;font-size:.7rem;font-weight:800;padding:.2rem .55rem;border-radius:4px;margin-top:.3rem;border:1px solid rgba(245,158,11,.3)}
+.plan-features{list-style:none;margin:1rem 0 1.5rem;flex:1}
+.plan-features li{display:flex;align-items:flex-start;gap:.5rem;font-size:.855rem;color:#444;padding:.35rem 0;border-bottom:1px solid #f5f5f5}
+.plan-features li:last-child{border:none}
+.plan-features li::before{content:'✓';color:var(--red);font-weight:900;flex-shrink:0;margin-top:.05rem}
+.plan-btn{display:block;text-align:center;background:var(--red);color:#fff;padding:.9rem;border-radius:9px;font-size:.92rem;font-weight:800;text-decoration:none;transition:all .2s;border:none;cursor:pointer;font-family:var(--font);width:100%}
+.plan-btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+.plan.featured .plan-btn{box-shadow:0 4px 18px rgba(218,0,33,.4)}
+.plan-sub{text-align:center;font-size:.7rem;color:var(--gray);margin-top:.6rem}
+.vstack-wrap{background:linear-gradient(135deg,#1a0003,#2d0006)}
+.vstack-inner{max-width:780px;margin:0 auto;text-align:center;padding:4.5rem 1.5rem}
+.vstack-title{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:#fff;letter-spacing:-.025em;margin-bottom:.5rem}
+.vstack-sub{color:rgba(255,255,255,.6);font-size:.95rem;margin-bottom:2.5rem}
+.vstack-items{display:flex;flex-direction:column;gap:.75rem;margin-bottom:2.5rem}
+.vstack-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.vstack-item-left{display:flex;align-items:center;gap:.85rem;text-align:left}
+.vstack-item-icon{font-size:1.3rem;width:40px;flex-shrink:0;text-align:center}
+.vstack-item-name{font-size:.92rem;font-weight:700;color:#fff}
+.vstack-item-desc{font-size:.78rem;color:rgba(255,255,255,.5)}
+.vstack-value{font-size:.88rem;font-weight:800;color:#fcd34d;white-space:nowrap}
+.vstack-divider{border:none;border-top:1px dashed rgba(255,255,255,.15);margin:.5rem 0}
+.vstack-total-row{display:flex;align-items:center;justify-content:space-between;padding:.5rem 1.5rem}
+.vstack-total-label{font-size:1rem;font-weight:800;color:rgba(255,255,255,.7)}
+.vstack-total-val{font-size:1.3rem;font-weight:900;color:#fcd34d;text-decoration:line-through}
+.vstack-yours{background:var(--red);border-radius:10px;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between;margin-top:.5rem}
+.vstack-yours-label{font-size:1rem;font-weight:800;color:#fff}
+.vstack-yours-val{font-size:1.6rem;font-weight:900;color:#fff}
+.steps-wrap{background:var(--off)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2rem;margin-top:2.5rem}
+.step{text-align:center}
+.step-num{width:54px;height:54px;background:var(--red);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.25rem;font-weight:900;margin:0 auto .9rem}
+.step-title{font-size:.98rem;font-weight:800;color:var(--dark);margin-bottom:.35rem}
+.step-desc{font-size:.83rem;color:var(--gray);line-height:1.55}
+.benefits-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.15rem;margin-top:2.5rem}
+.benefit{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.4rem;display:flex;gap:.9rem;align-items:flex-start;transition:transform .2s,box-shadow .2s}
+.benefit:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(0,0,0,.07)}
+.benefit-icon{width:46px;height:46px;background:var(--red-light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.benefit-title{font-size:.92rem;font-weight:800;color:var(--dark);margin-bottom:.2rem}
+.benefit-desc{font-size:.81rem;color:var(--gray);line-height:1.5}
+.testi-wrap{background:var(--off)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.15rem;margin-top:2.5rem}
+.testi{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.5rem}
+.testi-stars{color:var(--red);font-size:.88rem;margin-bottom:.65rem;letter-spacing:.04em}
+.testi-text{font-size:.88rem;color:#444;line-height:1.65;margin-bottom:.9rem;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:.6rem}
+.testi-avatar{width:36px;height:36px;border-radius:50%;background:var(--red-light);color:var(--red);font-weight:800;font-size:.78rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.testi-name{font-size:.85rem;font-weight:700;color:var(--dark)}
+.testi-loc{font-size:.73rem;color:var(--gray)}
+.risk-section{background:#fff;padding:3.5rem 1.5rem}
+.risk-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.risk-card{background:var(--off);border:1px solid var(--border);border-radius:var(--r);padding:1.5rem;text-align:center}
+.risk-icon{font-size:2rem;margin-bottom:.6rem}
+.risk-title{font-size:.95rem;font-weight:800;color:var(--dark);margin-bottom:.35rem}
+.risk-desc{font-size:.8rem;color:var(--gray);line-height:1.55}
+.calc-section{background:var(--off)}
+.calc-wrap{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:2.5rem;margin-top:2.5rem;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+@media(max-width:640px){.calc-grid{grid-template-columns:1fr}}
+.calc-q{margin-bottom:1.5rem}
+.calc-qlabel{font-size:.87rem;font-weight:700;color:var(--dark);margin-bottom:.6rem;display:block}
+.opts{display:flex;gap:.45rem;flex-wrap:wrap}
+.opt{padding:.42rem .95rem;border:1.5px solid var(--border);border-radius:100px;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .18s;background:transparent;color:var(--gray);font-family:var(--font)}
+.opt:hover{border-color:var(--red);color:var(--red)}
+.opt.on{background:var(--red);border-color:var(--red);color:#fff}
+.calc-result{background:linear-gradient(135deg,#1a0003,#3d0008);border-radius:var(--r);padding:2rem;display:flex;flex-direction:column;gap:.7rem}
+.calc-res-label{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.5)}
+.calc-res-plan{font-size:1.5rem;font-weight:900;color:#fff;line-height:1.15}
+.calc-res-why{font-size:.83rem;color:rgba(255,255,255,.6);line-height:1.55}
+.calc-res-btn{background:var(--red);color:#fff;padding:.85rem 1.25rem;border-radius:8px;font-size:.9rem;font-weight:800;text-decoration:none;text-align:center;transition:background .2s;display:none;border:none;cursor:pointer;font-family:var(--font)}
+.calc-res-btn:hover{background:var(--red-mid)}
+.calc-placeholder{color:rgba(255,255,255,.3);font-size:.88rem;font-style:italic}
+.faq-list{margin-top:2rem;max-width:700px;margin-left:auto;margin-right:auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;text-align:left;padding:1.1rem 0;display:flex;align-items:center;justify-content:space-between;font-size:.93rem;font-weight:700;color:var(--dark);background:none;border:none;cursor:pointer;font-family:var(--font);gap:1rem;transition:color .2s}
+.faq-q:hover{color:var(--red)}
+.faq-arrow{font-size:1.3rem;flex-shrink:0;transition:transform .3s;color:var(--gray);font-weight:400}
+.faq-item.open .faq-arrow{transform:rotate(45deg);color:var(--red)}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height .35s cubic-bezier(.4,0,.2,1)}
+.faq-item.open .faq-ans{max-height:220px}
+.faq-ans p{font-size:.86rem;color:var(--gray);line-height:1.7;padding-bottom:1.1rem}
+.big-cta{background:linear-gradient(135deg,#a50019 0%,#da0021 50%,#a50019 100%);padding:5.5rem 1.5rem;text-align:center}
+.big-cta-inner{max-width:640px;margin:0 auto}
+.big-cta-tag{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,.55);margin-bottom:.75rem}
+.big-cta h2{font-size:clamp(1.9rem,4.5vw,3.1rem);font-weight:900;color:#fff;letter-spacing:-.03em;margin-bottom:.75rem;line-height:1.05}
+.big-cta p{font-size:1rem;color:rgba(255,255,255,.7);margin-bottom:2.25rem;line-height:1.65}
+.btn-cta-white{background:#fff;color:var(--red);padding:1.15rem 2.8rem;border-radius:100px;font-size:1.05rem;font-weight:900;text-decoration:none;display:inline-flex;align-items:center;gap:.5rem;transition:all .2s;box-shadow:0 4px 24px rgba(0,0,0,.25)}
+.btn-cta-white:hover{transform:translateY(-2px);box-shadow:0 10px 36px rgba(0,0,0,.35)}
+.cta-reassurance{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem}
+.cta-r-item{font-size:.78rem;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:.3rem}
+.footer{background:#0a0a0a;color:rgba(255,255,255,.35);padding:2rem 1.5rem;text-align:center;font-size:.77rem}
+.footer a{color:rgba(255,255,255,.35);text-decoration:none}
+.footer a:hover{color:rgba(255,255,255,.6)}
+.wa-float{position:fixed;bottom:1.5rem;right:1.5rem;z-index:90}
+.wa-float a{display:flex;align-items:center;gap:.55rem;background:#25D366;color:#fff;padding:.8rem 1.2rem;border-radius:100px;font-size:.85rem;font-weight:700;text-decoration:none;box-shadow:0 4px 24px rgba(37,211,102,.5);transition:all .2s;animation:wabounce 2.8s ease-in-out infinite}
+.wa-float a:hover{animation:none;transform:translateY(-3px);box-shadow:0 8px 36px rgba(37,211,102,.55)}
+@keyframes wabounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.wa-float svg{width:19px;height:19px;fill:currentColor;flex-shrink:0}
+.sticky-bar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:89;background:#fff;border-top:1px solid var(--border);padding:.7rem .9rem;gap:.55rem}
+@media(max-width:600px){.sticky-bar{display:flex}.wa-float{display:none}}
+.sticky-wa{flex:2;background:#25D366;color:#fff;padding:.78rem;border-radius:9px;font-size:.83rem;font-weight:800;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:.4rem}
+.sticky-call{flex:1;background:var(--red);color:#fff;padding:.78rem;border-radius:9px;font-size:.83rem;font-weight:800;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;display:none;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(5px)}
+.overlay.show{display:flex}
+.modal{background:#fff;border-radius:20px;max-width:430px;width:100%;position:relative;animation:popIn .35s cubic-bezier(.34,1.56,.64,1);overflow:hidden}
+@keyframes popIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
+.modal-header{background:linear-gradient(135deg,#1a0003,#da0021);padding:2rem 2rem 1.5rem;text-align:center;position:relative}
+.modal-x{position:absolute;top:.85rem;right:.85rem;background:rgba(255,255,255,.15);border:none;cursor:pointer;font-size:.9rem;color:#fff;line-height:1;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.modal-x:hover{background:rgba(255,255,255,.3)}
+.modal-gift{font-size:2.8rem;margin-bottom:.5rem;display:block;animation:giftspin .5s ease-out .3s both}
+@keyframes giftspin{from{transform:rotate(-20deg) scale(.5)}to{transform:rotate(0deg) scale(1)}}
+.modal-title{font-size:1.3rem;font-weight:900;color:#fff;margin-bottom:.3rem;line-height:1.15}
+.modal-subtitle{font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.5}
+.modal-offer-strip{background:var(--gold);padding:.6rem 1rem;text-align:center;font-size:.78rem;font-weight:800;color:#78350F;display:flex;align-items:center;justify-content:center;gap:.4rem}
+.modal-body{padding:1.5rem 2rem 2rem}
+.modal-bullets{list-style:none;margin-bottom:1.25rem;display:flex;flex-direction:column;gap:.5rem}
+.modal-bullets li{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:#444;font-weight:500}
+.modal-bullets li::before{content:'✓';background:var(--red);color:#fff;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:900;flex-shrink:0}
+.field{margin-bottom:.85rem}
+.field label{display:block;font-size:.75rem;font-weight:800;color:var(--dark);margin-bottom:.32rem;text-transform:uppercase;letter-spacing:.05em}
+.field input{width:100%;padding:.72rem 1rem;border:1.5px solid var(--border);border-radius:9px;font-family:var(--font);font-size:.88rem;outline:none;transition:border .2s;color:var(--dark);background:#fff}
+.field input:focus{border-color:var(--red)}
+.field input::placeholder{color:#bbb}
+.modal-btn{width:100%;background:var(--red);color:#fff;padding:.95rem;border-radius:10px;font-size:1rem;font-weight:900;border:none;cursor:pointer;font-family:var(--font);transition:all .2s}
+.modal-btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+.modal-success{background:rgba(34,197,94,.1);color:#15803D;padding:.8rem;border-radius:9px;font-size:.875rem;font-weight:700;text-align:center;display:none;margin-top:.75rem;border:1px solid rgba(34,197,94,.2)}
+.modal-fine{font-size:.7rem;color:#bbb;text-align:center;margin-top:.8rem}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media(max-width:600px){.big-cta,.footer{padding-bottom:6rem}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="topbar-msg">⚡ Oferta especial de hoy:</span>
+  <strong style="color:#fcd34d">Amazon Prime + Gigas Celular + Telefonía Fija INCLUIDOS</strong>
+  <span class="topbar-msg">· Vence en:</span>
+  <span class="countdown"><span class="countdown-num" id="cdH">08</span>h <span class="countdown-num" id="cdM">59</span>m <span class="countdown-num" id="cdS">59</span>s</span>
+</div>
+
+<div class="logobar">
+  <div class="logo">
+    <div class="logo-mark">FIBRA+</div>
+    <span class="logo-name">Internet Hogar</span>
+  </div>
+  <div class="logobar-right">
+    <span class="logobar-phones">📞 ¿Dudas? Escríbenos ahora</span>
+    <a href="https://wa.me/593987392080?text=Hola,%20quiero%20contratar%20internet%20fibra%20%C3%B3ptica" target="_blank" class="logobar-cta">Contratar ahora →</a>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-pulse"></span>
+      🔥 Oferta por tiempo limitado — Solo quedan <span id="heroSlots">7</span> cupos hoy
+    </div>
+    <h1>El internet que <em>tu familia</em><br>se merece.<span class="hi"> Por fin.</span></h1>
+    <p class="hero-sub">Fibra óptica real. Sin cortes. Sin excusas. Desde <strong style="color:#fff">$20.70/mes</strong> con instalación gratis hoy mismo.</p>
+    <div class="hero-offer-pill">🎁 Hoy incluye: instalación gratis + Amazon Prime + gigas para tu celular</div>
+    <div class="hero-ctas">
+      <a href="https://wa.me/593987392080?text=Hola,%20vi%20la%20oferta%20y%20quiero%20contratar%20internet%20fibra%20%C3%B3ptica" target="_blank" class="btn-primary">
+        <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Quiero mi plan ahora
+      </a>
+      <a href="#planes" class="btn-secondary">Ver todos los planes ↓</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">✅ Instalación gratis hoy</div>
+      <div class="trust-item">✅ Amazon Prime incluido</div>
+      <div class="trust-item">✅ Telefonía fija ilimitada</div>
+      <div class="trust-item">✅ Soporte 24/7 real</div>
+    </div>
+  </div>
+</section>
+
+<div class="scarcity">
+  <span class="scarcity-text">⚠️ Atención: la oferta de instalación gratis vence hoy.</span>
+  <span class="scarcity-slots" id="scarcitySlots">Solo 7 cupos disponibles</span>
+  <span class="scarcity-text">No dejes pasar esta oportunidad.</span>
+</div>
+
+<div class="proof-strip">
+  <div class="proof-inner">
+    <div class="proof-item"><span class="proof-num" data-to="4800" data-suffix="+">0</span><span class="proof-label">Hogares conectados</span></div>
+    <div class="proof-item"><span class="proof-num" data-to="99" data-suffix="%">0</span><span class="proof-label">Clientes satisfechos</span></div>
+    <div class="proof-item"><span class="proof-num" data-to="24" data-suffix="h">0</span><span class="proof-label">Instalación garantizada</span></div>
+    <div class="proof-item"><span class="proof-num">⭐ 4.9</span><span class="proof-label">Calificación promedio</span></div>
+  </div>
+</div>
+
+<section id="planes" class="section plans-section">
+  <div class="container">
+    <div class="centered reveal">
+      <div class="section-tag">Planes disponibles hoy</div>
+      <h2 class="section-title">Elige tu velocidad. Instala hoy.</h2>
+      <p class="section-sub">Todos los planes incluyen instalación gratis, router WiFi, Amazon Prime y telefonía fija ilimitada.</p>
+    </div>
+    <div class="plans-grid" id="plansGrid"></div>
+    <p style="text-align:center;font-size:.75rem;color:var(--gray);margin-top:1.25rem">* Precios finales incluyen IVA (15%). Precio base desde $18/mes. Oferta de instalación gratis aplica a nuevas contrataciones del día. Sujeto a cobertura.</p>
+  </div>
+</section>
+
+<div class="vstack-wrap">
+  <div class="vstack-inner">
+    <div class="section-tag" style="color:rgba(255,255,255,.45)">Lo que recibes hoy</div>
+    <h2 class="vstack-title">Todo esto viene incluido<br>en tu plan de fibra óptica</h2>
+    <p class="vstack-sub">No es solo internet. Es todo lo que tu hogar necesita para estar 100% conectado.</p>
+    <div class="vstack-items">
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">🌐</div><div><div class="vstack-item-name">Fibra óptica hasta 1 GB de velocidad</div><div class="vstack-item-desc">Conexión directa, sin compartir señal</div></div></div><div class="vstack-value">Incluido</div></div>
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">📡</div><div><div class="vstack-item-name">Router WiFi de última generación</div><div class="vstack-item-desc">Cubre toda tu casa sin puntos ciegos</div></div></div><div class="vstack-value">Valor $45</div></div>
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">🎬</div><div><div class="vstack-item-name">Amazon Prime o HBO Max</div><div class="vstack-item-desc">Series, películas y fútbol en todos tus planes</div></div></div><div class="vstack-value">Incluido</div></div>
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">📺</div><div><div class="vstack-item-name">Streaming TV — 92 canales</div><div class="vstack-item-desc">Disponible en Plan Avanzado y Ultra</div></div></div><div class="vstack-value">Incluido</div></div>
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">📱</div><div><div class="vstack-item-name">Gigas gratis para tu celular</div><div class="vstack-item-desc">10 GB (Esencial) o 20 GB (Avanzado y Ultra)</div></div></div><div class="vstack-value">Incluido</div></div>
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">📞</div><div><div class="vstack-item-name">Telefonía fija ilimitada</div><div class="vstack-item-desc">Llama sin límites desde tu casa</div></div></div><div class="vstack-value">Incluido</div></div>
+      <div class="vstack-item"><div class="vstack-item-left"><div class="vstack-item-icon">🔧</div><div><div class="vstack-item-name">Instalación profesional en tu hogar</div><div class="vstack-item-desc">Técnico certificado, sin costo extra</div></div></div><div class="vstack-value" style="color:#86efac">HOY GRATIS</div></div>
+    </div>
+    <hr class="vstack-divider">
+    <div class="vstack-total-row"><span class="vstack-total-label">Valor total si lo pagaras por separado:</span><span class="vstack-total-val">$150+</span></div>
+    <div class="vstack-yours"><span class="vstack-yours-label">Tú pagas hoy:</span><span class="vstack-yours-val">Desde $20.70/mes 🎉</span></div>
+    <div style="margin-top:1.5rem">
+      <a href="https://wa.me/593987392080?text=Hola,%20quiero%20aprovechar%20la%20oferta%20de%20hoy" target="_blank" class="btn-primary" style="font-size:1rem;padding:1rem 2.5rem;justify-content:center;display:inline-flex">Quiero aprovechar esta oferta →</a>
+    </div>
+  </div>
+</div>
+
+<section class="section steps-wrap">
+  <div class="container">
+    <div class="centered reveal">
+      <div class="section-tag">Así de simple</div>
+      <h2 class="section-title">Conectado en 3 pasos</h2>
+      <p class="section-sub">De cero a internet en menos de 24 horas.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><div class="step-num">1</div><div class="step-title">Escríbenos por WhatsApp</div><div class="step-desc">Cuéntanos cuántas personas viven en tu hogar y te recomendamos el plan perfecto en minutos.</div></div>
+      <div class="step"><div class="step-num">2</div><div class="step-title">Confirmamos tu dirección</div><div class="step-desc">Verificamos cobertura y agendamos la instalación en el horario que más te convenga.</div></div>
+      <div class="step"><div class="step-num">3</div><div class="step-title">Técnico en tu puerta</div><div class="step-desc">Nuestro técnico instala todo en tu hogar. Mismo día o siguiente. Gratis. Sin sorpresas.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-tag">Por qué somos diferentes</div>
+      <h2 class="section-title">Internet que trabaja<br>como tú lo necesitas</h2>
+      <p class="section-sub">No vendemos promesas. Entregamos resultados.</p>
+    </div>
+    <div class="benefits-grid reveal" id="benefitsGrid"></div>
+  </div>
+</section>
+
+<section class="section testi-wrap">
+  <div class="container">
+    <div class="centered reveal">
+      <div class="section-tag">Clientes reales, resultados reales</div>
+      <h2 class="section-title">Miles de familias<br>ya están conectadas</h2>
+      <p class="section-sub" style="margin:auto">Esto es lo que dicen quienes ya dieron el paso.</p>
+    </div>
+    <div class="testi-grid reveal" id="testiGrid"></div>
+  </div>
+</section>
+
+<div class="risk-section">
+  <div class="container">
+    <div class="centered reveal" style="margin-bottom:1.75rem">
+      <div class="section-tag">Tu tranquilidad está garantizada</div>
+      <h2 class="section-title">Cero riesgo para ti</h2>
+    </div>
+    <div class="risk-inner reveal">
+      <div class="risk-card"><div class="risk-icon">🔧</div><div class="risk-title">Instalación garantizada</div><div class="risk-desc">Si no podemos instalar por causas nuestras, no te cobramos nada. Ni un centavo.</div></div>
+      <div class="risk-card"><div class="risk-icon">⚡</div><div class="risk-title">Velocidad comprobable</div><div class="risk-desc">Hacemos un test de velocidad ante ti al terminar la instalación. Lo que contratas, lo que recibes.</div></div>
+      <div class="risk-card"><div class="risk-icon">🛡️</div><div class="risk-title">Soporte real incluido</div><div class="risk-desc">Si hay un problema, llamamos o vamos a tu casa. Porque eso es lo que promete un servicio de verdad.</div></div>
+      <div class="risk-card"><div class="risk-icon">💳</div><div class="risk-title">Sin cobros ocultos</div><div class="risk-desc">El precio que ves es el precio que pagas. Sin cargos de activación, sin tarifas sorpresa al mes siguiente.</div></div>
+    </div>
+  </div>
+</div>
+
+<section id="comparador" class="section calc-section">
+  <div class="container">
+    <div class="reveal">
+      <div class="section-tag">Asesoría personalizada gratis</div>
+      <h2 class="section-title">¿Cuál plan es exactamente para ti?</h2>
+      <p class="section-sub">Responde 4 preguntas y te decimos el plan ideal. Sin rodeos.</p>
+    </div>
+    <div class="calc-wrap reveal">
+      <div class="calc-grid">
+        <div>
+          <div class="calc-q"><span class="calc-qlabel">¿Cuántas personas usan internet?</span><div class="opts" data-g="personas"><button class="opt" data-v="1">Solo yo</button><button class="opt" data-v="2">2 personas</button><button class="opt" data-v="3">3 personas</button><button class="opt" data-v="4">4 o más</button></div></div>
+          <div class="calc-q"><span class="calc-qlabel">¿Juegan videojuegos online?</span><div class="opts" data-g="gaming"><button class="opt" data-v="si">Sí, seguido</button><button class="opt" data-v="no">No</button></div></div>
+          <div class="calc-q"><span class="calc-qlabel">¿Ven Netflix, YouTube o streaming?</span><div class="opts" data-g="stream"><button class="opt" data-v="si">Sí, a diario</button><button class="opt" data-v="no">Poco</button></div></div>
+          <div class="calc-q"><span class="calc-qlabel">¿Trabajan o estudian desde casa?</span><div class="opts" data-g="trabajo"><button class="opt" data-v="si">Sí</button><button class="opt" data-v="no">No</button></div></div>
+        </div>
+        <div class="calc-result" id="calcResult">
+          <div class="calc-res-label">Tu plan recomendado</div>
+          <div class="calc-res-plan" id="calcPlan"><span class="calc-placeholder">← Responde las preguntas</span></div>
+          <div class="calc-res-why" id="calcWhy">En segundos sabrás exactamente qué plan se ajusta a tu hogar y tu bolsillo.</div>
+          <a href="#" class="calc-res-btn" id="calcBtn">Contratar este plan por WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--off)">
+  <div class="container">
+    <div class="centered reveal">
+      <div class="section-tag">Preguntas frecuentes</div>
+      <h2 class="section-title">Lo que todos preguntan<br>antes de contratar</h2>
+    </div>
+    <div class="faq-list reveal" id="faqList"></div>
+    <div style="text-align:center;margin-top:2.5rem">
+      <p style="font-size:.9rem;color:var(--gray);margin-bottom:1rem">¿Tienes otra pregunta? Te respondemos en segundos.</p>
+      <a href="https://wa.me/593987392080?text=Hola,%20tengo%20una%20pregunta%20sobre%20los%20planes%20de%20internet" target="_blank" class="btn-primary">Preguntar por WhatsApp →</a>
+    </div>
+  </div>
+</section>
+
+<div class="big-cta">
+  <div class="big-cta-inner">
+    <div class="big-cta-tag">⏳ La oferta vence hoy</div>
+    <h2>Deja de pagar por internet<br>que no funciona.</h2>
+    <p>Tu familia merece una conexión que esté cuando la necesitan. Instalación gratis hoy. Tu asesor responde en menos de 5 minutos.</p>
+    <a href="https://wa.me/593987392080?text=Hola,%20quiero%20contratar%20internet%20fibra%20%C3%B3ptica%20con%20la%20oferta%20de%20hoy" target="_blank" class="btn-cta-white">
+      <svg width="19" height="19" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Contratar ahora por WhatsApp
+    </a>
+    <div class="cta-reassurance">
+      <span class="cta-r-item">✅ Instalación gratis hoy</span>
+      <span class="cta-r-item">✅ Amazon Prime incluido</span>
+      <span class="cta-r-item">✅ Sin cobros ocultos</span>
+      <span class="cta-r-item">✅ Telefonía fija ilimitada</span>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>© 2026 Internet Fibra Óptica Hogar · Distribuidores autorizados · <a href="#">Términos</a> · <a href="#">Privacidad</a></p>
+</div>
+
+<div class="wa-float">
+  <a href="https://wa.me/593987392080?text=Hola,%20quiero%20información%20sobre%20los%20planes%20de%20internet" target="_blank">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    Hablar con asesor
+  </a>
+</div>
+
+<div class="sticky-bar">
+  <a href="https://wa.me/593987392080?text=Hola,%20quiero%20internet%20fibra%20%C3%B3ptica" target="_blank" class="sticky-wa">
+    <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    WhatsApp
+  </a>
+  <a href="tel:+593987392080" class="sticky-call">📞 Llamar</a>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-header">
+      <button class="modal-x" onclick="closeModal()">✕</button>
+      <span class="modal-gift">🎁</span>
+      <div class="modal-title">¡Espera! Tenemos una<br>oferta exclusiva para ti</div>
+      <div class="modal-subtitle">Solo para visitantes de hoy. No la verás en ningún otro lado.</div>
+    </div>
+    <div class="modal-offer-strip">🔥 &nbsp;INSTALACIÓN GRATIS + AMAZON PRIME + GIGAS PARA TU CELULAR &nbsp;🔥</div>
+    <div class="modal-body">
+      <ul class="modal-bullets">
+        <li>Instalación profesional en tu hogar HOY GRATIS ($45 de valor)</li>
+        <li>Amazon Prime o HBO Max incluido en todos los planes</li>
+        <li>Telefonía fija ilimitada desde casa</li>
+        <li>Tu asesor personal te responde en menos de 5 minutos</li>
+      </ul>
+      <div class="field"><label>Tu nombre</label><input type="text" id="mName" placeholder="Ej: Carlos Pérez"></div>
+      <div class="field"><label>WhatsApp o celular</label><input type="tel" id="mPhone" placeholder="+593 99 999 9999"></div>
+      <div class="field"><label>Tu barrio o sector</label><input type="text" id="mSector" placeholder="Ej: Centro, Norte, Sur…"></div>
+      <button class="modal-btn" onclick="submitLead()">🎁 Quiero esta oferta ahora →</button>
+      <div class="modal-success" id="mSuccess">✅ ¡Listo! Un asesor te contacta en minutos con tu oferta personal.</div>
+      <p class="modal-fine">🔒 Tu número es privado. Nunca hacemos spam. Te contactamos solo una vez.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+const WA = "593987392080";
+
+const PLANS = [
+  {id:"esencial",name:"Plan Esencial",speed:"550",unit:"Mbps",price:"20.70",was:"18",saving:"Precio c/IVA incluido ✓",badge:null,featured:false,
+   feats:["Fibra óptica 550 Mbps","Router WiFi incluido","Amazon Prime incluido 🎬","10 GB gratis para tu celular 📱","Telefonía fija ilimitada 📞","Instalación gratis hoy","Hasta 20 dispositivos simultáneos"]},
+  {id:"avanzado",name:"Plan Avanzado",speed:"550",unit:"Mbps",price:"27.60",was:"24",saving:"Precio c/IVA incluido ✓",badge:"⭐ MÁS POPULAR",featured:true,
+   feats:["Fibra óptica 550 Mbps","Router WiFi 6 de alta potencia","Amazon Prime o HBO Max 🎬","Streaming TV — 92 canales 📺","20 GB gratis para tu celular 📱","Telefonía fija ilimitada 📞","Instalación gratis hoy"]},
+  {id:"ultra",name:"Plan Ultra 1 GB",speed:"1",unit:"GB",price:"29.90",was:"26",saving:"Precio c/IVA incluido ✓",badge:"🚀 MÁXIMA VELOCIDAD",featured:false,
+   feats:["Fibra óptica 1024 Mbps (1 GB)","Router Pro Mesh doble banda","Amazon Prime o HBO Max 🎬","20 GB gratis para tu celular 📱","Telefonía fija ilimitada 📞","Soporte prioritario 24/7","Instalación gratis hoy"]}
+];
+
+const BENEFITS = [
+  {icon:"⚡",title:"Velocidad real, no de anuncio",desc:"Lo que contratas es lo que mides. Hacemos un test de velocidad ante ti al terminar la instalación."},
+  {icon:"🔒",title:"Conexión que no se cae",desc:"Red redundante con 99.9% de disponibilidad. Cuando todos los demás fallan, nosotros seguimos en pie."},
+  {icon:"🎬",title:"Streaming sin buffering",desc:"Netflix, YouTube y TV en 4K en todos tus dispositivos a la vez. Olvídate de la ruedita de carga."},
+  {icon:"🎮",title:"Gaming sin excusas",desc:"Latencia ultrabaja para competir al máximo. Cada milisegundo importa y lo sabemos."},
+  {icon:"💼",title:"Teletrabajo sin interrupciones",desc:"Videollamadas en HD, VPN estable y subida rápida. Trabaja desde casa como si estuvieras en la oficina."},
+  {icon:"📞",title:"Soporte humano, no robots",desc:"Cuando llamas, contesta una persona real. Técnico certificado que resuelve, no que transfiere."}
+];
+
+const TESTIMONIALS = [
+  {name:"María G.",loc:"Zona Norte",stars:5,ini:"MG",text:"Llevaba 3 años con otra empresa y el internet siempre fallaba. Llevo 6 meses con este servicio y ni un solo corte. La instalación fue el mismo día que llamé."},
+  {name:"Carlos M.",loc:"Centro",stars:5,ini:"CM",text:"550 Mbps para toda la familia. Los niños hacen streaming, mi esposa tiene videollamadas y yo trabajo todo al mismo tiempo. Ningún problema jamás."},
+  {name:"Sofía A.",loc:"Zona Sur",stars:5,ini:"SA",text:"El asesor me recomendó el plan correcto, no el más caro. Eso me ganó. Y el técnico llegó puntual a la hora que prometieron. Muy profesionales."},
+  {name:"Roberto P.",loc:"Urb. Las Palmas",stars:5,ini:"RP",text:"Juego online todos los días. La latencia es increíble. Antes perdía partidas por lag. Ahora ningún problema. Vale cada centavo del Plan Ultra."},
+  {name:"Ana T.",loc:"Cdla. El Paraíso",stars:5,ini:"AT",text:"Lo que más me sorprendió: instalaron en 4 horas desde que llamé. Ni siquiera tuve que esperar al día siguiente. Servicio de primera."},
+  {name:"Luis F.",loc:"Barrio Central",stars:5,ini:"LF",text:"Tuve un problema un domingo a las 11pm. Llamé y me atendieron al instante. Técnico resolvió en 20 minutos. Eso ya no se consigue en ningún lado."}
+];
+
+const FAQS = [
+  {q:"¿La instalación es realmente gratis?",a:"Sí, 100% gratis para nuevas contrataciones realizadas hoy. El técnico va a tu domicilio sin ningún costo de visita ni de instalación. Lo que ves es lo que pagas."},
+  {q:"¿Cuánto tarda la instalación?",a:"En la mayoría de casos instalamos el mismo día o al siguiente de confirmar. El técnico te contacta para acordar el horario que más te convenga."},
+  {q:"¿Cómo pago cada mes?",a:"Aceptamos transferencia bancaria, depósito, efectivo y aplicaciones de pago móvil. Simple y sin complicaciones."},
+  {q:"¿El router WiFi realmente viene incluido?",a:"Sí. Todos los planes incluyen router WiFi sin costo adicional. El Plan Avanzado y Ultra incluyen WiFi 6 de última generación."},
+  {q:"¿El Amazon Prime o HBO viene incluido siempre?",a:"Sí, todos los planes incluyen Amazon Prime. El Plan Avanzado y Ultra permiten elegir entre Amazon Prime o HBO Max, según tu preferencia."},
+  {q:"¿Puedo cambiar de plan más adelante?",a:"Por supuesto. Puedes subir o bajar de plan cuando quieras. El cambio aplica desde tu próxima facturación, sin trámites complicados."}
+];
+
+(function(){
+  const key='fiber_cd_end';
+  let end=+localStorage.getItem(key)||0;
+  if(!end||end<Date.now()){end=Date.now()+9*3600*1000;localStorage.setItem(key,end);}
+  function tick(){
+    const diff=Math.max(0,end-Date.now());
+    document.getElementById('cdH').textContent=String(Math.floor(diff/3600000)).padStart(2,'0');
+    document.getElementById('cdM').textContent=String(Math.floor((diff%3600000)/60000)).padStart(2,'0');
+    document.getElementById('cdS').textContent=String(Math.floor((diff%60000)/1000)).padStart(2,'0');
+    if(diff>0)setTimeout(tick,1000);
+  }
+  tick();
+})();
+
+(function(){
+  const key='fiber_slots';
+  let slots=+localStorage.getItem(key)||7;
+  if(Math.random()<.6&&slots>3){slots--;localStorage.setItem(key,slots);}
+  document.getElementById('heroSlots').textContent=slots;
+  document.getElementById('scarcitySlots').textContent=slots===1?'¡Solo queda 1 cupo hoy!':`Solo ${slots} cupos disponibles`;
+})();
+
+function renderPlans(){
+  document.getElementById('plansGrid').innerHTML=PLANS.map(p=>`
+    <div class="plan reveal${p.featured?' featured':''}">
+      ${p.badge?`<div class="plan-badge">${p.badge}</div>`:''}
+      <div class="plan-name">${p.name}</div>
+      <div class="plan-speed">${p.speed}<span> ${p.unit}</span></div>
+      <hr class="plan-divider">
+      <div class="plan-price-block">
+        <div class="plan-was">Base $${p.was} + IVA (15%)</div>
+        <div class="plan-price"><sup>$</sup>${p.price}<sub>/mes</sub></div>
+        <div class="plan-saving">${p.saving}</div>
+      </div>
+      <ul class="plan-features">${p.feats.map(f=>`<li>${f}</li>`).join('')}</ul>
+      <a href="https://wa.me/${WA}?text=Hola,%20quiero%20el%20${encodeURIComponent(p.name)}%20(${p.speed}%20${p.unit})%20con%20la%20oferta%20de%20hoy" target="_blank" class="plan-btn">Contratar ahora →</a>
+      <div class="plan-sub">⚡ Instalación gratis hoy · Router incluido</div>
+    </div>`).join('');
+}
+
+function renderBenefits(){
+  document.getElementById('benefitsGrid').innerHTML=BENEFITS.map(b=>`
+    <div class="benefit"><div class="benefit-icon">${b.icon}</div><div><div class="benefit-title">${b.title}</div><div class="benefit-desc">${b.desc}</div></div></div>`).join('');
+}
+
+function renderTestimonials(){
+  document.getElementById('testiGrid').innerHTML=TESTIMONIALS.map(t=>`
+    <div class="testi"><div class="testi-stars">${'⭐'.repeat(t.stars)}</div><div class="testi-text">"${t.text}"</div>
+    <div class="testi-author"><div class="testi-avatar">${t.ini}</div><div><div class="testi-name">${t.name}</div><div class="testi-loc">📍 ${t.loc}</div></div></div></div>`).join('');
+}
+
+function renderFAQ(){
+  document.getElementById('faqList').innerHTML=FAQS.map((f,i)=>`
+    <div class="faq-item" id="faq${i}">
+      <button class="faq-q" onclick="toggleFAQ(${i})">${f.q}<span class="faq-arrow">+</span></button>
+      <div class="faq-ans"><p>${f.a}</p></div>
+    </div>`).join('');
+}
+function toggleFAQ(i){
+  const el=document.getElementById('faq'+i),open=el.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(e=>e.classList.remove('open'));
+  if(!open)el.classList.add('open');
+}
+
+const cs={personas:null,gaming:null,stream:null,trabajo:null};
+document.querySelectorAll('.opts').forEach(g=>{
+  g.querySelectorAll('.opt').forEach(b=>{
+    b.addEventListener('click',()=>{
+      g.querySelectorAll('.opt').forEach(x=>x.classList.remove('on'));
+      b.classList.add('on');cs[g.dataset.g]=b.dataset.v;calcRecommend();
+    });
+  });
+});
+function calcRecommend(){
+  let s=0;
+  if(cs.personas==='1')s+=1;else if(cs.personas==='2')s+=2;else if(cs.personas==='3')s+=3;else if(cs.personas==='4')s+=5;
+  if(cs.gaming==='si')s+=3;if(cs.stream==='si')s+=2;if(cs.trabajo==='si')s+=2;
+  let p,why;
+  if(s<=4){p=PLANS[0];why='Para tu uso, el Plan Esencial cubre todo perfectamente: 550 Mbps, Amazon Prime y gigas para tu celular incluidos.';}
+  else if(s<=7){p=PLANS[1];why='El Plan Avanzado es ideal para ti: TV en streaming (92 canales), HBO o Amazon Prime y 20 GB para tu celular.';}
+  else{p=PLANS[2];why='Con gaming, streaming y teletrabajo intensivo, el Plan Ultra 1 GB es tu mejor opción. 1024 Mbps reales para toda la familia.';}
+  document.getElementById('calcPlan').innerHTML=`${p.name} · ${p.speed} ${p.unit} · <span style="color:#ff4d63">$${p.price}/mes</span>`;
+  document.getElementById('calcWhy').textContent=why;
+  const btn=document.getElementById('calcBtn');
+  btn.href=`https://wa.me/${WA}?text=Hola,%20el%20comparador%20me%20recomendó%20el%20${encodeURIComponent(p.name)},%20quiero%20contratarlo`;
+  btn.style.display='block';
+}
+
+function animCounter(el){
+  const target=+el.dataset.to,suf=el.dataset.suffix||'',start=performance.now(),dur=1800;
+  (function frame(now){const t=Math.min((now-start)/dur,1),ease=1-Math.pow(1-t,3);el.textContent=Math.floor(ease*target)+suf;if(t<1)requestAnimationFrame(frame);})(start);
+}
+document.querySelectorAll('[data-to]').forEach(el=>{
+  new IntersectionObserver(entries=>{if(entries[0].isIntersecting)animCounter(el);},{threshold:.5}).observe(el);
+});
+
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');});},{threshold:.1});
+function initReveal(){document.querySelectorAll('.reveal').forEach(el=>io.observe(el));}
+
+let shown=false;
+setTimeout(()=>{if(!shown&&!localStorage.getItem('fiber_lead_done')){shown=true;document.getElementById('overlay').classList.add('show');}},25000);
+document.addEventListener('mouseleave',e=>{if(e.clientY<10&&!shown&&!localStorage.getItem('fiber_lead_done')){shown=true;document.getElementById('overlay').classList.add('show');}});
+function closeModal(){document.getElementById('overlay').classList.remove('show');}
+document.getElementById('overlay').addEventListener('click',e=>{if(e.target.id==='overlay')closeModal();});
+
+const leads=JSON.parse(localStorage.getItem('fiber_leads')||'[]');
+function submitLead(){
+  const n=document.getElementById('mName').value.trim();
+  const p=document.getElementById('mPhone').value.trim();
+  const s=document.getElementById('mSector').value.trim();
+  if(!n||!p){document.getElementById('mName').style.borderColor=!n?'var(--red)':'';document.getElementById('mPhone').style.borderColor=!p?'var(--red)':'';return;}
+  leads.push({name:n,phone:p,sector:s,date:new Date().toISOString()});
+  localStorage.setItem('fiber_leads',JSON.stringify(leads));
+  localStorage.setItem('fiber_lead_done','1');
+  document.getElementById('mSuccess').style.display='block';
+  document.querySelector('.modal-btn').style.display='none';
+  setTimeout(closeModal,2500);
+}
+
+renderPlans();renderBenefits();renderTestimonials();renderFAQ();
+setTimeout(initReveal,100);
+</script>
+</body>
+</html>
